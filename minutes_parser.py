@@ -340,7 +340,12 @@ def clean_name(raw):
     if raw is None:
         return None
     name = re.sub(r"\s+", " ", raw).strip().rstrip(".,;")
-    name = re.sub(r"^Councilor\b", "Councillor", name)
+    # An unfilled blank in an agenda ("Mover ________________") is nobody.
+    if re.fullmatch(r"[_\s]+", name):
+        return None
+    # Misspelled title only ("Councilor", "Counicllor"); surnames are never
+    # guessed, so an unknown one still fails the audit.
+    name = re.sub(r"^(?:Councilor|Counicllor)\b", "Councillor", name)
     name = NAME_FIXES.get(name, name)
     return name or None
 
