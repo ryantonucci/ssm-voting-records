@@ -1,0 +1,37 @@
+name: Debug Nov 16 vote (temporary)
+on:
+  push:
+    branches: [debug/nov-16-vote]
+permissions:
+  contents: read
+jobs:
+  debug:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - uses: actions/cache/restore@v4
+        with:
+          path: pdfs
+          key: pdfs-debug-none
+          restore-keys: pdfs-
+      - name: Show pages
+        run: |
+          python3 - <<'PY'
+          import glob, json, pdfplumber
+          from minutes_parser import read_lines, parse_pdf
+          fs = sorted(glob.glob("pdfs/2026-12-07_agenda_*.pdf"))
+          print(fs)
+          p = [f for f in fs if "Merged" in f][0]
+          with pdfplumber.open(p) as pdf:
+              for ln in read_lines(pdf, range(24, 27)):
+                  print("LN", ln["page"], round(ln["top"]), round(ln["x0"]), ln["font"], "|", ln["text"], "|", [(w[0], round(w[1])) for w in ln["words"]] if len(ln["words"]) < 7 else "")
+          main, emb = parse_pdf(p, "agenda")
+          for e in emb:
+              if e["meeting_date"] == "2026-11-16":
+                  print("PARSED", json.dumps(e, indent=1))
+          PY
