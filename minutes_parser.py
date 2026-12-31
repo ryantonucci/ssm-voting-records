@@ -123,7 +123,9 @@ MONTHS = (
     "January|February|March|April|May|June|July|August|September|October|November|December"
 )
 RUNNING_HEADER_RE = re.compile(
-    rf"^(?:{MONTHS})\s+\d{{1,2}},\s+\d{{4}}\b.*\b(?:Minutes|Agenda|Minute)s?\b", re.IGNORECASE
+    rf"^(?:(?:{MONTHS})\s+\d{{1,2}},\s+\d{{4}}\b.*\b(?:Minutes|Agenda|Minute)s?\b"
+    # "Minutes of November 16, 2026 Inaugural Meeting of Council"
+    rf"|Minutes of (?:{MONTHS})\s+\d{{1,2}},\s+\d{{4}}\s+(?:\w+\s+)?Meeting of (?:City )?Council$)", re.IGNORECASE
 )
 FOOTER_RE = re.compile(r"^(?:\d{1,3}\s+)?(?:Page\s+\d+\s+of\s+\d+)?(?:\s+.*(?:Minutes|Agenda))?$|^\d{1,3}$")
 PAGE_OF_RE = re.compile(r"Page\s+\d+\s+of\s+\d+")
@@ -151,6 +153,8 @@ NAME_FIXES = {
     "Coun. L. Vezeau-Allen": "Councillor L. Vezeau-Allen",
     # vote-table typo in the December 12, 2022 minutes
     "Councillor M. Shoemaker": "Mayor M. Shoemaker",
+    # vote table of the November 16, 2026 minutes prints this name without a title
+    "S. Pagnucco": "Councillor S. Pagnucco",
 }
 
 
