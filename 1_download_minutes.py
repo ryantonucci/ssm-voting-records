@@ -135,7 +135,27 @@ def fetch_media_for_term(term):
     return items
 
 
+def download_archive():
+    """Older minutes from the City's public GitHub archive. The list is fixed
+    (archive_sources.json), so this only downloads anything once."""
+    files = json.loads(Path("archive_sources.json").read_text())["files"]
+    missing = [f for f in files if not (OUT_DIR / f["file"]).exists()]
+    print(f"Archive minutes: {len(files)} listed, {len(missing)} to download.")
+    failed = []
+    for f in missing:
+        try:
+            r = requests.get(f["url"], timeout=60)
+            r.raise_for_status()
+            (OUT_DIR / f["file"]).write_bytes(r.content)
+        except requests.RequestException as e:
+            failed.append(f["file"])
+            print(f"  ! failed: {f['file']}: {e}")
+        time.sleep(0.1)
+    return failed
+
+
 def main():
+    download_archive()
     print("Querying WordPress media API...")
     all_items = {}  # id -> item, de-duplicated across search terms
     for term in SEARCH_TERMS:

@@ -77,7 +77,7 @@ PAGE_FURNITURE_RE = re.compile(
     r"(?:Minutes|Agenda)\b(?! item)"
 )
 MOTION_LINE_RE = re.compile(r"\b(?:Moved by|Seconded by):|\bMover Councillor\b|\bSeconder Councillor\b")
-VOTE_TABLE_RE = re.compile(r"For Against Conflict Absent|\bResults \d+ \d+ \d+ \d+\b")
+VOTE_TABLE_RE = re.compile(r"For Against (?:Conflict |Abstain )*Absent|\bResults \d+ \d+ \d+\b")
 PROCEDURAL_RE = re.compile(
     r"^(?:Resolved that )?(?:the Agenda for .* be approved|the Minutes of .* be approved|"
     r"this Council now adjourn|all the items listed under date|all By-laws under item)",
@@ -103,6 +103,14 @@ def roster_for(terms, date):
     return set(names)
 
 
+def mayor_for(terms, date):
+    mayor = terms[0]["mayor"]
+    for t in terms:
+        if date and date >= t["start"]:
+            mayor = t["mayor"]
+    return mayor
+
+
 def doc_key(doc):
     """Which meeting document this is, independent of the PDF's file name."""
     if doc.get("meeting_date") and doc.get("meeting_type"):
@@ -117,7 +125,8 @@ def audit_doc(doc, terms):
     items = doc["items"]
     is_minutes = doc["document_type"] == "minutes"
     roster = roster_for(terms, doc.get("meeting_date"))
-    roster_with_mayor = roster | {"Mayor M. Shoemaker"}
+    mayor = mayor_for(terms, doc.get("meeting_date"))
+    roster_with_mayor = roster | {mayor}
 
     def flag(code, item, detail):
         num = item["item_number"] if item else "-"
@@ -203,14 +212,16 @@ def audit_doc(doc, terms):
             enacted_owner[b].append(num)
 
         mover, seconder, outcome = it.get("mover"), it.get("seconder"), it.get("outcome")
+        # A notice of motion is only announced: no seconder, no vote.
+        notice = title.lower().startswith("notice of motion")
         if is_minutes:
-            if mover and not outcome:
+            if mover and not outcome and not notice:
                 flag("MOVER_NO_OUTCOME", it, f"moved by {mover} but no outcome")
             if outcome and not mover and outcome != "Not Dealt With":
                 flag("OUTCOME_NO_MOVER", it, f"{outcome} but no mover")
             if mover and not text:
                 flag("TEXT_EMPTY", it, "motion has a mover but no resolution text")
-        if mover and not seconder:
+        if mover and not seconder and not notice:
             flag("MOVER_NO_SECONDER", it, f"moved by {mover}, no seconder")
         if mover and mover == seconder:
             flag("MOVER_EQ_SECONDER", it, mover)
@@ -218,7 +229,7 @@ def audit_doc(doc, terms):
         for mo in it.get("motions", []):
             for role in ("mover", "seconder"):
                 name = mo.get(role)
-                if name and name not in roster:
+                if name and name not in roster_with_mayor:
                     flag("UNKNOWN_NAME", it, f"{mo['kind']} {role} {name!r} not on the roster")
             rv = mo.get("recorded_vote")
             if rv:
@@ -229,8 +240,14 @@ def audit_doc(doc, terms):
                     missing = sorted(roster_with_mayor - names)
                     flag("VOTE_ROSTER", it, f"{mo['kind']}: extra {extra} missing {missing}")
                 tally = Counter(v for v in votes.values() if v)
-                res = rv.get("results") or {}
-                if res and any(tally.get(k, 0) != res.get(k, 0) for k in ("for", "against", "conflict", "absent")):
+                res = dict(rv.get("results") or {})
+                if res and "conflict" not in res:
+                    # No Conflict column: those members are counted as absent,
+                    # or not counted at all.
+                    n = tally.pop("conflict", 0)
+                    if tally.get("absent", 0) != res.get("absent", 0):
+                        tally["absent"] += n
+                if res and any(tally.get(k, 0) != res.get(k, 0) for k in ("for", "against", "conflict", "abstain", "absent")):
                     flag("VOTE_RESULTS_MISMATCH", it, f"{mo['kind']}: marks {dict(tally)} vs results {res}")
                 if mo.get("outcome") in ("Carried", "Defeated") and res:
                     passed = res.get("for", 0) > res.get("against", 0)

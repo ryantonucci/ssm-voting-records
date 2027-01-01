@@ -170,6 +170,191 @@
       "key": "MOVER_NO_OUTCOME|2026-09-21|Regular|minutes|14",
       "checked_against": "2026-09-21_minutes_Post-Meeting-Minutes-Regular-Council-Meeting_Sep21_2026-English.pdf",
       "reason": "Genuine: closed-session motion printed at the top of the minutes without a Carried line."
+    },
+    {
+      "key": "MOVER_NO_OUTCOME|2019-03-18|Regular|minutes|11",
+      "checked_against": "2019-03-18_minutes_2019_03_18_MINUTES.pdf",
+      "reason": "Genuine: no Carried line under the by-laws motion or these by-laws."
+    },
+    {
+      "key": "MOVER_NO_OUTCOME|2019-03-18|Regular|minutes|11.1.1",
+      "checked_against": "2019-03-18_minutes_2019_03_18_MINUTES.pdf",
+      "reason": "Genuine: no Carried line under the by-laws motion or these by-laws."
+    },
+    {
+      "key": "MOVER_NO_OUTCOME|2019-03-18|Regular|minutes|11.1.2",
+      "checked_against": "2019-03-18_minutes_2019_03_18_MINUTES.pdf",
+      "reason": "Genuine: no Carried line under the by-laws motion or these by-laws."
+    },
+    {
+      "key": "MOVER_NO_OUTCOME|2019-03-18|Regular|minutes|11.1.3",
+      "checked_against": "2019-03-18_minutes_2019_03_18_MINUTES.pdf",
+      "reason": "Genuine: no Carried line under the by-laws motion or these by-laws."
+    },
+    {
+      "key": "MOVER_NO_OUTCOME|2019-03-18|Regular|minutes|11.1.4",
+      "checked_against": "2019-03-18_minutes_2019_03_18_MINUTES.pdf",
+      "reason": "Genuine: no Carried line under the by-laws motion or these by-laws."
+    },
+    {
+      "key": "MOVER_NO_OUTCOME|2019-03-18|Regular|minutes|11.1.5",
+      "checked_against": "2019-03-18_minutes_2019_03_18_MINUTES.pdf",
+      "reason": "Genuine: no Carried line under the by-laws motion or these by-laws."
+    },
+    {
+      "key": "MOVER_NO_OUTCOME|2019-03-18|Regular|minutes|11.1.6",
+      "checked_against": "2019-03-18_minutes_2019_03_18_MINUTES.pdf",
+      "reason": "Genuine: no Carried line under the by-laws motion or these by-laws."
+    },
+    {
+      "key": "MOVER_NO_OUTCOME|2019-03-18|Regular|minutes|11.1.9",
+      "checked_against": "2019-03-18_minutes_2019_03_18_MINUTES.pdf",
+      "reason": "Genuine: no Carried line under the by-laws motion or these by-laws."
+    },
+    {
+      "key": "MOVER_NO_OUTCOME|2019-03-18|Regular|minutes|11.1.10",
+      "checked_against": "2019-03-18_minutes_2019_03_18_MINUTES.pdf",
+      "reason": "Genuine: no Carried line under the by-laws motion or these by-laws."
+    },
+    {
+      "key": "MOVER_NO_OUTCOME|2019-03-18|Regular|minutes|11.1.11",
+      "checked_against": "2019-03-18_minutes_2019_03_18_MINUTES.pdf",
+      "reason": "Genuine: no Carried line under the by-laws motion or these by-laws."
+    },
+    {
+      "key": "MOVER_NO_OUTCOME|2019-03-18|Regular|minutes|11.1.12",
+      "checked_against": "2019-03-18_minutes_2019_03_18_MINUTES.pdf",
+      "reason": "Genuine: no Carried line under the by-laws motion or these by-laws."
+    },
+    {
+      "key": "MOVER_NO_OUTCOME|2019-03-18|Regular|minutes|11.1.13",
+      "checked_against": "2019-03-18_minutes_2019_03_18_MINUTES.pdf",
+      "reason": "Genuine: no Carried line under the by-laws motion or these by-laws."
+    },
+    {
+      "key": "MOVER_NO_OUTCOME|2019-03-18|Regular|minutes|11.3.1",
+      "checked_against": "2019-03-18_minutes_2019_03_18_MINUTES.pdf",
+      "reason": "Genuine: no Carried line under the by-laws motion or these by-laws."
+    },
+    {
+      "key": "BYLAW_TITLE_NOT_ENACTED|2019-04-01|Regular|minutes|11.1.1",
+      "checked_against": "2019-04-01_minutes_2019_04_01_MINUTES.pdf",
+      "reason": "Typo in the heading's by-law number; the right number is set in corrections.json."
+    },
+    {
+      "key": "BYLAW_TEXT_MISMATCH|2019-04-01|Regular|minutes|11.1.1",
+      "checked_against": "2019-04-01_minutes_2019_04_01_MINUTES.pdf",
+      "reason": "Typo in the heading's by-law number; the right number is set in corrections.json."
+    },
+    {
+      "key": "OUTCOME_NO_MOVER|2019-06-17|Regular|minutes|7.8.1.2",
+      "checked_against": "2019-06-17_minutes_2019_06_17_Minutes.pdf",
+      "reason": "Genuine: PUC shareholder resolutions, printed without mover or seconder."
+    },
+    {
+      "key": "MOVER_NO_OUTCOME|2019-11-18|Regular|minutes|14",
+      "checked_against": "2019-11-18_minutes_2019_11_18_Minutes.pdf",
+      "reason": "Genuine: routine motion printed without a Carried line."
+    },
+    {
+      "key": "BYLAW_TITLE_NOT_ENACTED|2020-02-03|Regular|minutes|11.1.12",
+      "checked_against": "2020-02-03_minutes_2020_02_03_Minutes.pdf",
+      "reason": "Typo in the heading's by-law number; the right number is set in corrections.json."
+    },
+    {
+      "key": "BYLAW_TEXT_MISMATCH|2020-02-03|Regular|minutes|11.1.12",
+      "checked_against": "2020-02-03_minutes_2020_02_03_Minutes.pdf",
+      "reason": "Typo in the heading's by-law number; the right number is set in corrections.json."
+    },
+    {
+      "key": "BYLAW_TITLE_NOT_ENACTED|2020-02-03|Regular|minutes|11.2.1",
+      "checked_against": "2020-02-03_minutes_2020_02_03_Minutes.pdf",
+      "reason": "Typo in the heading's by-law number; the right number is set in corrections.json."
+    },
+    {
+      "key": "BYLAW_TEXT_MISMATCH|2020-02-03|Regular|minutes|11.2.1",
+      "checked_against": "2020-02-03_minutes_2020_02_03_Minutes.pdf",
+      "reason": "Typo in the heading's by-law number; the right number is set in corrections.json."
+    },
+    {
+      "key": "MOVER_NO_OUTCOME|2020-04-06|Regular|minutes|13",
+      "checked_against": "2020-04-06_minutes_2020_04_06_Minutes.pdf",
+      "reason": "Genuine: routine motion printed without a Carried line."
+    },
+    {
+      "key": "MOVER_NO_OUTCOME|2020-08-10|Regular|minutes|14",
+      "checked_against": "2020-08-10_minutes_2020_08_10_Minutes.pdf",
+      "reason": "Genuine: routine motion printed without a Carried line."
+    },
+    {
+      "key": "PROCEDURAL_IN_SUBITEM|2020-09-28|Regular|minutes|11.1",
+      "checked_against": "2020-09-29_minutes_2020_09_29_Minutes.pdf",
+      "reason": "Genuine: the motion for all by-laws is printed under 11.1 instead of 11."
+    },
+    {
+      "key": "MOVER_NO_OUTCOME|2020-10-26|Regular|minutes|14",
+      "checked_against": "2020-10-26_minutes_2020_10_26_Minutes.pdf",
+      "reason": "Genuine: routine motion printed without a Carried line."
+    },
+    {
+      "key": "MOVER_NO_OUTCOME|2020-11-30|Regular|minutes|4",
+      "checked_against": "2020-11-30_minutes_2020_11_30_Minutes.pdf",
+      "reason": "Genuine: routine motion printed without a Carried line."
+    },
+    {
+      "key": "BYLAW_TEXT_MISMATCH|2021-05-31|Regular|minutes|11.1.5",
+      "checked_against": "2021-05-31_minutes_2021_05_31_Minutes.pdf",
+      "reason": "Typo in the motion text; the heading number fits the surrounding sequence and is kept."
+    },
+    {
+      "key": "BYLAW_TITLE_NOT_ENACTED|2021-11-15|Regular|minutes|11.1.1",
+      "checked_against": "2021-11-15_minutes_2021_11_15_Minutes.pdf",
+      "reason": "Typo in the heading's by-law number; the right number is set in corrections.json."
+    },
+    {
+      "key": "BYLAW_TEXT_MISMATCH|2021-11-15|Regular|minutes|11.1.1",
+      "checked_against": "2021-11-15_minutes_2021_11_15_Minutes.pdf",
+      "reason": "Typo in the heading's by-law number; the right number is set in corrections.json."
+    },
+    {
+      "key": "MOVER_NO_OUTCOME|2021-11-29|Regular|minutes|11.1.2",
+      "checked_against": "2021-11-29_minutes_2021_11_29_Minutes.pdf",
+      "reason": "Genuine: no result printed; passed December 7, 2021 (see corrections.json)."
+    },
+    {
+      "key": "MOVER_NO_OUTCOME|2022-02-22|Regular|minutes|13",
+      "checked_against": "2022-02-22_minutes_2022_02_22_Minutes.pdf",
+      "reason": "Genuine: routine motion printed without a Carried line."
+    },
+    {
+      "key": "PROCEDURAL_IN_SUBITEM|2022-03-21|Regular|minutes|11.1",
+      "checked_against": "2022-03-21_minutes_2022_03_21_Minutes.pdf",
+      "reason": "Genuine: the motion for all by-laws is printed under 11.1 instead of 11."
+    },
+    {
+      "key": "MOVER_NO_OUTCOME|2022-05-02|Regular|minutes|2",
+      "checked_against": "2022-05-02_minutes_2022_05_02_Minutes.pdf",
+      "reason": "Genuine: routine motion printed without a Carried line."
+    },
+    {
+      "key": "MOVER_NO_OUTCOME|2022-05-02|Regular|minutes|5",
+      "checked_against": "2022-05-02_minutes_2022_05_02_Minutes.pdf",
+      "reason": "Genuine: routine motion printed without a Carried line."
+    },
+    {
+      "key": "TEXT_HAS_PAGE_FURNITURE|2022-07-11|Regular|minutes|7.26",
+      "checked_against": "2022-07-11_minutes_2022_07_11_Minutes.pdf",
+      "reason": "Genuine: the resolution refers to the August 29, 2022 Council Agenda."
+    },
+    {
+      "key": "BYLAW_TEXT_MISMATCH|2022-08-08|Regular|minutes|8.6.1",
+      "checked_against": "2022-08-08_minutes_2022_08_08_Minutes.pdf",
+      "reason": "Typo in the motion text; the heading number fits the surrounding sequence and is kept."
+    },
+    {
+      "key": "BYLAW_TEXT_MISMATCH|2022-08-29|Regular|minutes|12.1.3",
+      "checked_against": "2022-08-29_minutes_2022_08_29_Minutes.pdf",
+      "reason": "Typo in the motion text; the heading number fits the surrounding sequence and is kept."
     }
   ]
 }

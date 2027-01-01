@@ -34,6 +34,23 @@
         { "ward": 5, "name": "Councillor C. Gardi" },
         { "ward": 5, "name": "Councillor M. Scott" }
       ]
+    },
+    {
+      "term": "2018–2022",
+      "start": "2018-12-03",
+      "mayor": "Mayor C. Provenzano",
+      "councillors": [
+        { "ward": 1, "name": "Councillor P. Christian" },
+        { "ward": 1, "name": "Councillor S. Hollingsworth" },
+        { "ward": 2, "name": "Councillor L. Dufour" },
+        { "ward": 2, "name": "Councillor L. Vezeau-Allen" },
+        { "ward": 3, "name": "Councillor D. Hilsinger" },
+        { "ward": 3, "name": "Councillor M. Shoemaker" },
+        { "ward": 4, "name": "Councillor M. Bruni" },
+        { "ward": 4, "name": "Councillor R. Niro" },
+        { "ward": 5, "name": "Councillor C. Gardi" },
+        { "ward": 5, "name": "Councillor M. Scott" }
+      ]
     }
   ]
 }

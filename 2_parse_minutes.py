@@ -40,6 +40,7 @@ import re
 from multiprocessing import Pool
 from pathlib import Path
 
+import corrections
 from minutes_parser import parse_pdf
 
 PDF_DIR = Path("pdfs")
@@ -135,6 +136,12 @@ def main():
             continue
         seen.add(key)
         records.append(r)
+
+    fixes = corrections.load()
+    used = {k for r in records for k in corrections.apply(r, fixes)}
+    print(f"Applied {len(used)} of {len(fixes)} hand-checked corrections.")
+    for meeting, item in sorted(set(fixes) - used):
+        print(f"  ! correction for {meeting} item {item} matched nothing")
 
     all_rows = []
     all_councillors = set()

@@ -1,0 +1,276 @@
+{
+  "_comment": "Hand-checked corrections; see corrections.py. Every reason is shown on the site.",
+  "corrections": [
+    {
+      "meeting": "2019-01-14|Regular|minutes",
+      "item": "7.1.2",
+      "outcome": "Carried",
+      "reason": "The minutes record this as 'Carried as Amended' under the amendment."
+    },
+    {
+      "meeting": "2019-08-12|Regular|minutes",
+      "item": "6.5",
+      "main_motion": 2,
+      "reason": "Decided by the recorded vote on the amended wording (9 to 0), printed after the amendment."
+    },
+    {
+      "meeting": "2020-12-14|Regular|minutes",
+      "item": "6.15",
+      "main_motion": 2,
+      "reason": "Decided by the recorded vote on the amended wording (11 to 0), printed after the amendment."
+    },
+    {
+      "meeting": "2021-05-10|Regular|minutes",
+      "item": "6.1",
+      "outcome": "Withdrawn",
+      "reason": "The minutes say this item was pulled from the agenda because the specifications changed."
+    },
+    {
+      "meeting": "2021-05-10|Regular|minutes",
+      "item": "6.6",
+      "outcome": "Referred",
+      "reason": "Council voted 11 to 0 to refer this back to staff instead of deciding it."
+    },
+    {
+      "meeting": "2021-05-31|Regular|minutes",
+      "item": "11.1.1",
+      "outcome": "Referred",
+      "reason": "Council voted 10 to 1 to refer this by-law to staff instead of passing it."
+    },
+    {
+      "meeting": "2021-06-14|Regular|minutes",
+      "item": "7.3.1",
+      "outcome": "Referred",
+      "reason": "Council voted 11 to 0 to refer this to staff instead of deciding it."
+    },
+    {
+      "meeting": "2022-08-08|Regular|minutes",
+      "item": "8.7.3",
+      "outcome": "Postponed",
+      "reason": "Council voted 11 to 0 to postpone this to December 12, 2022."
+    },
+    {
+      "meeting": "2022-09-20|Regular|minutes",
+      "item": "7.8",
+      "outcome": "Withdrawn",
+      "reason": "The minutes say the motion was withdrawn at the property owner's request."
+    },
+    {
+      "meeting": "2025-04-07|Regular|minutes",
+      "item": "8.3.2.1",
+      "main_motion": 1,
+      "reason": "A motion to postpone had no seconder. Council then passed this expanded motion 9 to 1, with 1 conflict."
+    },
+    {
+      "meeting": "2025-04-07|Regular|minutes",
+      "item": "8.3.2",
+      "outcome": "Not Dealt With",
+      "reason": "Replaced by the expanded motion recorded as item 8.3.2.1, which carried."
+    },
+    {
+      "meeting": "2019-04-01|Regular|minutes",
+      "item": "11.1.1",
+      "bylaw_numbers": [
+        "2019-58"
+      ],
+      "reason": "The heading says By-law 2018-58, but the motion and the numbering around it show By-law 2019-58."
+    },
+    {
+      "meeting": "2020-02-03|Regular|minutes",
+      "item": "11.1.12",
+      "bylaw_numbers": [
+        "2020-48"
+      ],
+      "reason": "The heading says By-law 2019-48, but the motion and the numbering around it show By-law 2020-48."
+    },
+    {
+      "meeting": "2020-02-03|Regular|minutes",
+      "item": "11.2.1",
+      "bylaw_numbers": [
+        "2020-49"
+      ],
+      "reason": "The heading says By-law 2019-49, but the motion and the numbering around it show By-law 2020-49."
+    },
+    {
+      "meeting": "2021-11-15|Regular|minutes",
+      "item": "11.1.1",
+      "bylaw_numbers": [
+        "2021-201"
+      ],
+      "reason": "The heading says By-law 2020-201, but the motion and the numbering around it show By-law 2021-201."
+    },
+    {
+      "meeting": "2019-04-01|Regular|minutes",
+      "item": "11.1.7",
+      "outcome": "Carried",
+      "reason": "No result is printed for this item. It was covered by the motion approving all by-laws on the agenda together, which carried."
+    },
+    {
+      "meeting": "2022-03-21|Regular|minutes",
+      "item": "6.2",
+      "outcome": "Carried",
+      "reason": "No result is printed for this item. It was covered by the motion approving all consent agenda items together, which carried."
+    },
+    {
+      "meeting": "2022-03-21|Regular|minutes",
+      "item": "6.4",
+      "outcome": "Carried",
+      "reason": "No result is printed for this item. It was covered by the motion approving all consent agenda items together, which carried."
+    },
+    {
+      "meeting": "2022-03-21|Regular|minutes",
+      "item": "6.6",
+      "outcome": "Carried",
+      "reason": "No result is printed for this item. It was covered by the motion approving all consent agenda items together, which carried."
+    },
+    {
+      "meeting": "2022-03-21|Regular|minutes",
+      "item": "6.7",
+      "outcome": "Carried",
+      "reason": "No result is printed for this item. It was covered by the motion approving all consent agenda items together, which carried."
+    },
+    {
+      "meeting": "2022-03-21|Regular|minutes",
+      "item": "6.8",
+      "outcome": "Carried",
+      "reason": "No result is printed for this item. It was covered by the motion approving all consent agenda items together, which carried."
+    },
+    {
+      "meeting": "2022-03-21|Regular|minutes",
+      "item": "6.11",
+      "outcome": "Carried",
+      "reason": "No result is printed for this item. It was covered by the motion approving all consent agenda items together, which carried."
+    },
+    {
+      "meeting": "2022-03-21|Regular|minutes",
+      "item": "6.13",
+      "outcome": "Carried",
+      "reason": "No result is printed for this item. It was covered by the motion approving all consent agenda items together, which carried."
+    },
+    {
+      "meeting": "2022-03-21|Regular|minutes",
+      "item": "6.14",
+      "outcome": "Carried",
+      "reason": "No result is printed for this item. It was covered by the motion approving all consent agenda items together, which carried."
+    },
+    {
+      "meeting": "2022-03-21|Regular|minutes",
+      "item": "6.15",
+      "outcome": "Carried",
+      "reason": "No result is printed for this item. It was covered by the motion approving all consent agenda items together, which carried."
+    },
+    {
+      "meeting": "2022-03-21|Regular|minutes",
+      "item": "6.16",
+      "outcome": "Carried",
+      "reason": "No result is printed for this item. It was covered by the motion approving all consent agenda items together, which carried."
+    },
+    {
+      "meeting": "2022-03-21|Regular|minutes",
+      "item": "6.17",
+      "outcome": "Carried",
+      "reason": "No result is printed for this item. It was covered by the motion approving all consent agenda items together, which carried."
+    },
+    {
+      "meeting": "2022-03-21|Regular|minutes",
+      "item": "6.26",
+      "outcome": "Carried",
+      "reason": "No result is printed for this item. It was covered by the motion approving all consent agenda items together, which carried."
+    },
+    {
+      "meeting": "2022-03-21|Regular|minutes",
+      "item": "11.1.1",
+      "outcome": "Carried",
+      "reason": "No result is printed for this item. It was covered by the motion approving all by-laws on the agenda together, which carried."
+    },
+    {
+      "meeting": "2022-03-21|Regular|minutes",
+      "item": "11.1.2",
+      "outcome": "Carried",
+      "reason": "No result is printed for this item. It was covered by the motion approving all by-laws on the agenda together, which carried."
+    },
+    {
+      "meeting": "2022-03-21|Regular|minutes",
+      "item": "11.1.4",
+      "outcome": "Carried",
+      "reason": "No result is printed for this item. It was covered by the motion approving all by-laws on the agenda together, which carried."
+    },
+    {
+      "meeting": "2022-03-21|Regular|minutes",
+      "item": "11.1.6",
+      "outcome": "Carried",
+      "reason": "No result is printed for this item. It was covered by the motion approving all by-laws on the agenda together, which carried."
+    },
+    {
+      "meeting": "2022-03-21|Regular|minutes",
+      "item": "11.1.7",
+      "outcome": "Carried",
+      "reason": "No result is printed for this item. It was covered by the motion approving all by-laws on the agenda together, which carried."
+    },
+    {
+      "meeting": "2022-03-21|Regular|minutes",
+      "item": "11.1.8",
+      "outcome": "Carried",
+      "reason": "No result is printed for this item. It was covered by the motion approving all by-laws on the agenda together, which carried."
+    },
+    {
+      "meeting": "2022-03-21|Regular|minutes",
+      "item": "11.1.9",
+      "outcome": "Carried",
+      "reason": "No result is printed for this item. It was covered by the motion approving all by-laws on the agenda together, which carried."
+    },
+    {
+      "meeting": "2022-03-21|Regular|minutes",
+      "item": "11.1.10",
+      "outcome": "Carried",
+      "reason": "No result is printed for this item. It was covered by the motion approving all by-laws on the agenda together, which carried."
+    },
+    {
+      "meeting": "2022-03-21|Regular|minutes",
+      "item": "11.1.11",
+      "outcome": "Carried",
+      "reason": "No result is printed for this item. It was covered by the motion approving all by-laws on the agenda together, which carried."
+    },
+    {
+      "meeting": "2022-03-21|Regular|minutes",
+      "item": "11.1.12",
+      "outcome": "Carried",
+      "reason": "No result is printed for this item. It was covered by the motion approving all by-laws on the agenda together, which carried."
+    },
+    {
+      "meeting": "2022-03-21|Regular|minutes",
+      "item": "11.1.13",
+      "outcome": "Carried",
+      "reason": "No result is printed for this item. It was covered by the motion approving all by-laws on the agenda together, which carried."
+    },
+    {
+      "meeting": "2022-03-21|Regular|minutes",
+      "item": "11.1.14",
+      "outcome": "Carried",
+      "reason": "No result is printed for this item. It was covered by the motion approving all by-laws on the agenda together, which carried."
+    },
+    {
+      "meeting": "2022-03-21|Regular|minutes",
+      "item": "11.1.15",
+      "outcome": "Carried",
+      "reason": "No result is printed for this item. It was covered by the motion approving all by-laws on the agenda together, which carried."
+    },
+    {
+      "meeting": "2022-03-21|Regular|minutes",
+      "item": "11.1.16",
+      "outcome": "Carried",
+      "reason": "No result is printed for this item. It was covered by the motion approving all by-laws on the agenda together, which carried."
+    },
+    {
+      "meeting": "2022-03-21|Regular|minutes",
+      "item": "11.1.17",
+      "outcome": "Carried",
+      "reason": "No result is printed for this item. It was covered by the motion approving all by-laws on the agenda together, which carried."
+    },
+    {
+      "meeting": "2021-11-29|Regular|minutes",
+      "item": "11.1.2",
+      "reason": "No result is printed here. Council passed this by-law 11 to 0 at the budget meeting on December 7, 2021."
+    }
+  ]
+}

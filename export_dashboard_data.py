@@ -60,7 +60,7 @@ MOTION_LABELS = {
     "procedural": " (procedural motion)",
     "text": "",
 }
-VOTE_ROLES = {"for": "Voted for", "against": "Voted against", "conflict": "Conflict", "absent": "Absent"}
+VOTE_ROLES = {"for": "Voted for", "against": "Voted against", "conflict": "Conflict", "abstain": "Abstained", "absent": "Absent"}
 
 
 def recorded_votes(parsed_items, member):
@@ -148,6 +148,7 @@ def main():
         parsed = parsed_by_meeting.get(it["meeting_id"], {}).get(it["item_number"]) or {}
         full_text = parsed.get("resolution_text")
         it["fullText"] = full_text or it["title"]
+        it["note"] = parsed.get("correction")
         it["bylawCount"] = bylaw_counts.get(it["id"], 0)
         it["score"] = score_item(it["title"], it["fullText"], it["outcome"], it["bylawCount"])
 
@@ -163,6 +164,7 @@ def main():
             "score": it["score"],
             "bylawCount": it["bylawCount"],
             "sourceFile": it["sourceFile"],
+            **({"note": it["note"]} if it["note"] else {}),
         }
 
     def build_councillor(full_name, ward, term_items):
@@ -215,6 +217,7 @@ def main():
                     "score": it["score"],
                     "bylawCount": it["bylawCount"],
                     "sourceFile": it["sourceFile"],
+                    **({"note": it["note"]} if it["note"] else {}),
                 })
         rows.sort(key=lambda r: (r["date"] or ""), reverse=True)
         base.update(

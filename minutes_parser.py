@@ -123,9 +123,9 @@ MONTHS = (
     "January|February|March|April|May|June|July|August|September|October|November|December"
 )
 RUNNING_HEADER_RE = re.compile(
-    rf"^(?:(?:{MONTHS})\s+\d{{1,2}},\s+\d{{4}}\b.*\b(?:Minutes|Agenda|Minute)s?\b"
+    rf"^(?:(?:{MONTHS})\s+\d{{1,2}},?\s+\d{{4}}\b(?:.*\b(?:Minutes|Agenda|Minute)s?\b|\s+(?:Council|Budget|Special)(?: Council)? Meeting$)"
     # "Minutes of November 16, 2026 Inaugural Meeting of Council"
-    rf"|Minutes of (?:{MONTHS})\s+\d{{1,2}},\s+\d{{4}}\s+(?:\w+\s+)?Meeting of (?:City )?Council$)", re.IGNORECASE
+    rf"|Minutes of (?:{MONTHS})\s+\d{{1,2}}(?:\s+and\s+\d{{1,2}})?,\s+\d{{4}}\s+(?:\w+\s+)?Meeting(?: of (?:City )?Council)?$)", re.IGNORECASE
 )
 FOOTER_RE = re.compile(r"^(?:\d{1,3}\s+)?(?:Page\s+\d+\s+of\s+\d+)?(?:\s+.*(?:Minutes|Agenda))?$|^\d{1,3}$")
 PAGE_OF_RE = re.compile(r"Page\s+\d+\s+of\s+\d+")
@@ -133,8 +133,13 @@ SIGNATURE_RE = re.compile(r"^_{5,}$")
 
 TITLE_PAGE_RANGE_RE = re.compile(r"\s+\d+\s*[-–]\s*\d+\s*$")
 
-VOTE_COLUMNS = ("for", "against", "conflict", "absent")
-VOTE_HEADER_RE = re.compile(r"^For\s+Against\s+Conflict\s+Absent$", re.IGNORECASE)
+VOTE_COLUMNS = ("for", "against", "conflict", "abstain", "absent")
+# 2022 on: "For Against Conflict Absent". 2018-2022 also had no Conflict column,
+# sometimes an Abstain one, and a "Majority" / "Recorded" label in front.
+VOTE_HEADER_RE = re.compile(
+    r"^(?:Majority|Recorded(?:\s+Vote)?|TwoThirdsPresent)?\s*For\s+Against(?:\s+Conflict)?(?:\s+Abstain)?\s+Absent$",
+    re.IGNORECASE,
+)
 
 MEETING_TYPE_RE = re.compile(
     r"(Inaugural|Regular|Special|Budget)\s+Meeting\s+of\s+City\s+Council", re.IGNORECASE
@@ -151,11 +156,31 @@ NAME_FIXES = {
     "Councillor M Bruni": "Councillor M. Bruni",
     "Coun. A. Caputo": "Councillor A. Caputo",
     "Coun. L. Vezeau-Allen": "Councillor L. Vezeau-Allen",
-    # vote-table typo in the December 12, 2022 minutes
-    "Councillor M. Shoemaker": "Mayor M. Shoemaker",
     # vote table of the November 16, 2026 minutes prints this name without a title
     "S. Pagnucco": "Councillor S. Pagnucco",
 }
+
+
+# Matthew Shoemaker was a councillor until he took office as mayor; the
+# December 12, 2022 vote tables still call him "Councillor". Applied by date.
+SHOEMAKER_MAYOR_FROM = "2022-11-15"
+
+
+def fix_titles_by_date(doc):
+    """Corrects names whose right title depends on the meeting date."""
+    if (doc["meeting_date"] or "") < SHOEMAKER_MAYOR_FROM:
+        return doc
+    old, new = "Councillor M. Shoemaker", "Mayor M. Shoemaker"
+    for item in doc["items"]:
+        for d in [item] + item["motions"]:
+            for role in ("mover", "seconder"):
+                if d.get(role) == old:
+                    d[role] = new
+        votes = [item.get("recorded_vote")] + [(m.get("recorded_vote") or {}).get("votes") for m in item["motions"]]
+        for v in votes:
+            if v and old in v:
+                v[new] = v.pop(old)
+    return doc
 
 
 # ---------------------------------------------------------------------------
@@ -264,6 +289,27 @@ def read_lines(pdf, page_indices):
     return out
 
 
+# The "For" of a vote table header wrapped onto a second line ("For" below, or
+# split "F" / "or") in two 2022 minutes.
+SPLIT_HEADER_RE = re.compile(r"^(?:F\s+)?Against\s+Conflict\s+Absent$", re.IGNORECASE)
+
+
+def rejoin_split_vote_headers(lines):
+    out = []
+    skip = False
+    for ln, nxt in zip(lines, lines[1:] + [None]):
+        if skip:
+            skip = False
+            continue
+        if nxt and SPLIT_HEADER_RE.match(ln["text"]) and nxt["text"].lower() in ("for", "or"):
+            _, x0, x1 = nxt["words"][0]
+            words = [("For", x0, x1)] + [w for w in ln["words"] if w[0] != "F"]
+            ln = {**ln, "text": "For Against Conflict Absent", "words": words}
+            skip = True
+        out.append(ln)
+    return out
+
+
 def header_margin(lines):
     """The x position of item headers in this document. Headers sit at the
     left margin and everything else is indented, so this is the leftmost x
@@ -286,7 +332,7 @@ def _vote_columns(line):
         key = text.lower()
         if key in VOTE_COLUMNS:
             cols[key] = (x0 + x1) / 2
-    return cols if len(cols) == 4 else None
+    return cols if {"for", "against", "absent"} <= set(cols) else None
 
 
 def _nearest_column(cols, x):
@@ -316,11 +362,20 @@ class VoteTable:
         marks = [w for w in words if w[0].upper() == "X" and w[1] > self.name_x1]
         if not name_words and not marks:
             return False
-        if any(w[1] > self.name_x1 + 20 and w[0].upper() != "X" for w in words):
+        if any(w[1] > self.name_x1 + 20 and w[0].lower() not in ("x", "conflict") for w in words):
             return False  # ordinary text line -- table is over
         name = " ".join(w[0] for w in name_words)
         choice = _nearest_column(self.cols, (marks[0][1] + marks[0][2]) / 2) if marks else None
-        if marks or not self.rows:
+        if not marks and name_words != words and words[-1][0].lower() == "conflict":
+            choice = "conflict"  # the word itself printed where the X would go
+        if name.lower() in ("majority", "recorded", "recorded vote"):
+            return True  # label printed on its own line
+        # "(Conflict)" after a name explains why that member didn't vote.
+        m = re.search(r"\s*\((?:conflict|pecuniary)[^)]*\)$", name, re.IGNORECASE)
+        if m:
+            name, choice = name[: m.start()], "conflict"
+        # A member who didn't vote can be listed with no mark at all.
+        if marks or not self.rows or re.match(r"(?:Mayor|Councillor)\b", name):
             self.rows.append([name, choice])
         else:
             # wrapped name ("Councillor S." / "Hollingsworth")
@@ -408,10 +463,31 @@ def bylaw_mentions(text):
     return found
 
 
+def settle_unmarked_votes(motions, notes):
+    """Members listed in a vote table without a mark: in conflict when the item
+    says they declared one, else absent when the Results row counts exactly
+    that many more absent members. Anything else stays unmarked (None)."""
+    for mo in motions:
+        rv = mo["recorded_vote"]
+        if not rv:
+            continue
+        votes = rv["votes"]
+        for name in [n for n, v in votes.items() if v is None]:
+            if re.search(re.escape(name) + r" declared (?:a|an) ?(?:pecuniary )?(?:conflict|interest)", notes, re.IGNORECASE):
+                votes[name] = "conflict"
+        left = [n for n, v in votes.items() if v is None]
+        counted = (rv["results"] or {}).get("absent", 0)
+        marked = sum(v in ("absent", "conflict") for v in votes.values())
+        if left and counted == marked + len(left):
+            for name in left:
+                votes[name] = "absent"
+
+
 def _finish_item(item, doc_type):
     title = join_lines(item.pop("_title_lines"))
     item["title"] = title
     notes = item.pop("_notes")
+    settle_unmarked_votes(item["motions"], join_lines(notes))
     item.pop("_page", None)
     for mo in item["motions"]:
         mo["text"] = join_lines(mo.pop("_text"))
@@ -455,6 +531,13 @@ def _finish_item(item, doc_type):
     for mo in motions:
         if mo["outcome"] is None and DEFERRED_NOTE_RE.search(mo["text"]):
             mo["outcome"] = "Postponed" if "postponed" in mo["text"][-60:].lower() else "Deferred"
+
+    # A vote table with no Carried/Defeated line under it: the count decides.
+    # A tie loses (Municipal Act, 2001, s. 245).
+    for mo in motions:
+        res = (mo["recorded_vote"] or {}).get("results")
+        if mo["outcome"] is None and res and res.get("for", 0) + res.get("against", 0):
+            mo["outcome"] = "Carried" if res.get("for", 0) > res.get("against", 0) else "Defeated"
 
     early = item.pop("_early_outcome", None)
     if early and motions and motions[0]["outcome"] is None:
@@ -502,6 +585,7 @@ def _finish_item(item, doc_type):
 
 def parse_lines(lines, doc_type):
     """Turns the line stream of one document into a list of items."""
+    lines = rejoin_split_vote_headers(lines)
     margin = header_margin(lines)
     # The font used for item headers in this document ("Arial-BoldMT", or an
     # opaque "F2" in older PDFs). Deeper sub-items are sometimes indented
@@ -521,6 +605,15 @@ def parse_lines(lines, doc_type):
         if "bold" in heading_font.lower():
             return ln["bold"]
         return ln["font"] == heading_font
+
+    # A few 2021 minutes print runs of headers 16pt left of the rest. Both
+    # positions are header margins when several bold numbered lines sit there.
+    bold_xs = Counter(
+        round(l["x0"] / 2) * 2 for l in lines if l["bold"] and ITEM_NUM_RE.match(l["text"])
+    )
+    margins = [margin] + [
+        x for x, n in bold_xs.items() if margin is not None and n >= 3 and 0 < x - margin <= 24
+    ]
 
     items = []
     cur = None
@@ -575,7 +668,7 @@ def parse_lines(lines, doc_type):
 
         # --- item headers --------------------------------------------------
         hm = ITEM_NUM_RE.match(s)
-        at_margin = margin is None or abs(ln["x0"] - margin) <= 8
+        at_margin = margin is None or any(abs(ln["x0"] - x) <= 8 for x in margins)
         if hm and not at_margin and cur and heading_font and heading_style(ln):
             at_margin = ln["x0"] - margin <= 80 and _plausible_child(hm.group(1), cur["item_number"])
         if hm and at_margin and heading_font and not heading_style(ln):
@@ -887,4 +980,4 @@ def parse_pdf(path, doc_type):
                 else:
                     i += 1
                     lookahead -= 1
-    return main, embedded
+    return fix_titles_by_date(main), [fix_titles_by_date(e) for e in embedded]

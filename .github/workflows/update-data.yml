@@ -72,6 +72,7 @@ jobs:
           ALLOW_DATA_REGRESSION: ${{ inputs.allow_regression && '1' || '' }}
         run: |
           status=0
+          echo "::group::Name and header tests"; python3 tests/test_names.py || status=1; echo "::endgroup::"
           echo "::group::Gold-set test"; python3 tests/test_gold.py || status=1; echo "::endgroup::"
           echo "::group::Invariant audit"; python3 audit_minutes.py --json audit_report.json || status=1; echo "::endgroup::"
           echo "::group::Regression check"; python3 check_regression.py || status=1; echo "::endgroup::"

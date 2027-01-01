@@ -382,6 +382,21 @@ function ItemDetailModal({ item, onClose, roleLabel = 'Role' }) {
           </p>
         )}
 
+        {item.note && (
+          <p
+            style={{
+              fontSize: 13,
+              lineHeight: 1.5,
+              color: 'oklch(0.4 0 0)',
+              borderLeft: '3px solid oklch(0.15 0 0)',
+              paddingLeft: 12,
+              margin: '0 0 24px',
+            }}
+          >
+            <strong>Checked by hand:</strong> {item.note}
+          </p>
+        )}
+
         <div
           style={{
             display: 'grid',

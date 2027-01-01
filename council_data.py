@@ -43,9 +43,20 @@ def pick_one_meeting_per_date(all_meetings, item_counts):
     record for each date: minutes > agenda > unknown, tie-broken by whichever
     has more agenda items parsed out of it (a proxy for "the complete /
     merged / revised version" when a date has multiple candidate PDFs)."""
+    # A budget meeting and a regular one can share a date; each has its own
+    # minutes, so keep one record per (date, type). An agenda is only used for
+    # a date with no minutes at all (its title can name the type differently).
+    dates_with_minutes = {m["meeting_date"] for m in all_meetings if m["document_type"] == "minutes"}
     by_date = {}
     for m in all_meetings:
-        key = m["meeting_date"] or f"__undated_{m['id']}"
+        if not m["meeting_date"]:
+            key = f"__undated_{m['id']}"
+        elif m["document_type"] == "minutes":
+            key = (m["meeting_date"], m["meeting_type"])
+        elif m["meeting_date"] in dates_with_minutes:
+            continue
+        else:
+            key = m["meeting_date"]
         by_date.setdefault(key, []).append(m)
 
     winners = {}
@@ -67,7 +78,7 @@ def get_scoped_meetings(conn):
     cur = conn.cursor()
     cur.execute(
         """
-        SELECT m.id, m.meeting_date, m.source_file, m.document_type
+        SELECT m.id, m.meeting_date, m.source_file, m.document_type, m.meeting_type
         FROM meetings m
         WHERE m.meeting_type IS NOT NULL
         """

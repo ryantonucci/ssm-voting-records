@@ -1,0 +1,465 @@
+{
+ "_comment": "Minutes taken from the City's own public archive (https://github.com/cityssm/council-agendas), pinned to exact commits: the 2018-2022 term, plus two 2025 meetings whose minutes are missing or hard to find on saultstemarie.ca.",
+ "files": [
+  {
+   "date": "2018-12-03",
+   "file": "2018-12-03_minutes_2018_12_03_MINUTES.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2018/5454a0eb6c51596dd130e2c98c61802723ff2151/2018_12_03_MINUTES.pdf"
+  },
+  {
+   "date": "2018-12-10",
+   "file": "2018-12-10_minutes_2018_12_10_MINUTES.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2018/5454a0eb6c51596dd130e2c98c61802723ff2151/2018_12_10_MINUTES.pdf"
+  },
+  {
+   "date": "2019-01-14",
+   "file": "2019-01-14_minutes_2019_01_14_BUDGET_MINUTES.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2019/344f179c41195809110c56f0b093c0853c9bfbe2/2019_01_14_BUDGET_MINUTES.pdf"
+  },
+  {
+   "date": "2019-01-14",
+   "file": "2019-01-14_minutes_2019_01_14_MINUTES.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2019/344f179c41195809110c56f0b093c0853c9bfbe2/2019_01_14_MINUTES.pdf"
+  },
+  {
+   "date": "2019-01-28",
+   "file": "2019-01-28_minutes_2019_01_28_BUDGET_MINUTES.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2019/344f179c41195809110c56f0b093c0853c9bfbe2/2019_01_28_BUDGET_MINUTES.pdf"
+  },
+  {
+   "date": "2019-01-28",
+   "file": "2019-01-28_minutes_2019_01_28_MINUTES.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2019/344f179c41195809110c56f0b093c0853c9bfbe2/2019_01_28_MINUTES.pdf"
+  },
+  {
+   "date": "2019-02-04",
+   "file": "2019-02-04_minutes_2019_02_04_BUDGET_MINUTES.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2019/344f179c41195809110c56f0b093c0853c9bfbe2/2019_02_04_BUDGET_MINUTES.pdf"
+  },
+  {
+   "date": "2019-02-11",
+   "file": "2019-02-11_minutes_2019_02_11_MINUTES.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2019/344f179c41195809110c56f0b093c0853c9bfbe2/2019_02_11_MINUTES.pdf"
+  },
+  {
+   "date": "2019-03-04",
+   "file": "2019-03-04_minutes_2019_03_04_MINUTES.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2019/344f179c41195809110c56f0b093c0853c9bfbe2/2019_03_04_MINUTES.pdf"
+  },
+  {
+   "date": "2019-03-18",
+   "file": "2019-03-18_minutes_2019_03_18_MINUTES.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2019/344f179c41195809110c56f0b093c0853c9bfbe2/2019_03_18_MINUTES.pdf"
+  },
+  {
+   "date": "2019-04-01",
+   "file": "2019-04-01_minutes_2019_04_01_MINUTES.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2019/344f179c41195809110c56f0b093c0853c9bfbe2/2019_04_01_MINUTES.pdf"
+  },
+  {
+   "date": "2019-04-15",
+   "file": "2019-04-15_minutes_2019_04_15_MINUTES.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2019/344f179c41195809110c56f0b093c0853c9bfbe2/2019_04_15_MINUTES.pdf"
+  },
+  {
+   "date": "2019-05-06",
+   "file": "2019-05-06_minutes_2019_05_06_MINUTES.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2019/344f179c41195809110c56f0b093c0853c9bfbe2/2019_05_06_MINUTES.pdf"
+  },
+  {
+   "date": "2019-05-21",
+   "file": "2019-05-21_minutes_2019_05_21_MINUTES.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2019/344f179c41195809110c56f0b093c0853c9bfbe2/2019_05_21_MINUTES.pdf"
+  },
+  {
+   "date": "2019-06-03",
+   "file": "2019-06-03_minutes_2019_06_03_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2019/344f179c41195809110c56f0b093c0853c9bfbe2/2019_06_03_Minutes.pdf"
+  },
+  {
+   "date": "2019-06-17",
+   "file": "2019-06-17_minutes_2019_06_17_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2019/344f179c41195809110c56f0b093c0853c9bfbe2/2019_06_17_Minutes.pdf"
+  },
+  {
+   "date": "2019-07-15",
+   "file": "2019-07-15_minutes_2019_07_15_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2019/344f179c41195809110c56f0b093c0853c9bfbe2/2019_07_15_Minutes.pdf"
+  },
+  {
+   "date": "2019-08-12",
+   "file": "2019-08-12_minutes_2019_08_12_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2019/344f179c41195809110c56f0b093c0853c9bfbe2/2019_08_12_Minutes.pdf"
+  },
+  {
+   "date": "2019-09-09",
+   "file": "2019-09-09_minutes_2019_09_09_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2019/344f179c41195809110c56f0b093c0853c9bfbe2/2019_09_09_Minutes.pdf"
+  },
+  {
+   "date": "2019-09-23",
+   "file": "2019-09-23_minutes_2019_09_23_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2019/344f179c41195809110c56f0b093c0853c9bfbe2/2019_09_23_Minutes.pdf"
+  },
+  {
+   "date": "2019-10-07",
+   "file": "2019-10-07_minutes_2019_10_07_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2019/344f179c41195809110c56f0b093c0853c9bfbe2/2019_10_07_Minutes.pdf"
+  },
+  {
+   "date": "2019-10-22",
+   "file": "2019-10-22_minutes_2019_10_22_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2019/344f179c41195809110c56f0b093c0853c9bfbe2/2019_10_22_Minutes.pdf"
+  },
+  {
+   "date": "2019-11-04",
+   "file": "2019-11-04_minutes_2019_11_04_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2019/344f179c41195809110c56f0b093c0853c9bfbe2/2019_11_04_Minutes.pdf"
+  },
+  {
+   "date": "2019-11-18",
+   "file": "2019-11-18_minutes_2019_11_18_Budget_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2019/344f179c41195809110c56f0b093c0853c9bfbe2/2019_11_18_Budget_Minutes.pdf"
+  },
+  {
+   "date": "2019-11-18",
+   "file": "2019-11-18_minutes_2019_11_18_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2019/344f179c41195809110c56f0b093c0853c9bfbe2/2019_11_18_Minutes.pdf"
+  },
+  {
+   "date": "2019-12-02",
+   "file": "2019-12-02_minutes_2019_12_02_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2019/344f179c41195809110c56f0b093c0853c9bfbe2/2019_12_02_Minutes.pdf"
+  },
+  {
+   "date": "2019-12-09",
+   "file": "2019-12-09_minutes_2019_12_09_Budget_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2019/344f179c41195809110c56f0b093c0853c9bfbe2/2019_12_09_Budget_Minutes.pdf"
+  },
+  {
+   "date": "2020-01-06",
+   "file": "2020-01-06_minutes_2020_01_06_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2020/e2f4f99805d3af2885970d018ca97288131443c2/2020_01_06_Minutes.pdf"
+  },
+  {
+   "date": "2020-01-20",
+   "file": "2020-01-20_minutes_2020_01_20_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2020/e2f4f99805d3af2885970d018ca97288131443c2/2020_01_20_Minutes.pdf"
+  },
+  {
+   "date": "2020-02-03",
+   "file": "2020-02-03_minutes_2020_02_03_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2020/e2f4f99805d3af2885970d018ca97288131443c2/2020_02_03_Minutes.pdf"
+  },
+  {
+   "date": "2020-02-24",
+   "file": "2020-02-24_minutes_2020_02_24_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2020/e2f4f99805d3af2885970d018ca97288131443c2/2020_02_24_Minutes.pdf"
+  },
+  {
+   "date": "2020-03-02",
+   "file": "2020-03-02_minutes_2020_03_02_Special_Meeting_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2020/e2f4f99805d3af2885970d018ca97288131443c2/2020_03_02_Special_Meeting_Minutes.pdf"
+  },
+  {
+   "date": "2020-03-09",
+   "file": "2020-03-09_minutes_2020_03_09_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2020/e2f4f99805d3af2885970d018ca97288131443c2/2020_03_09_Minutes.pdf"
+  },
+  {
+   "date": "2020-03-23",
+   "file": "2020-03-23_minutes_2020_03_23_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2020/e2f4f99805d3af2885970d018ca97288131443c2/2020_03_23_Minutes.pdf"
+  },
+  {
+   "date": "2020-04-06",
+   "file": "2020-04-06_minutes_2020_04_06_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2020/e2f4f99805d3af2885970d018ca97288131443c2/2020_04_06_Minutes.pdf"
+  },
+  {
+   "date": "2020-04-27",
+   "file": "2020-04-27_minutes_2020_04_27_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2020/e2f4f99805d3af2885970d018ca97288131443c2/2020_04_27_Minutes.pdf"
+  },
+  {
+   "date": "2020-05-11",
+   "file": "2020-05-11_minutes_2020_05_11_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2020/e2f4f99805d3af2885970d018ca97288131443c2/2020_05_11_Minutes.pdf"
+  },
+  {
+   "date": "2020-05-25",
+   "file": "2020-05-25_minutes_2020_05_25_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2020/e2f4f99805d3af2885970d018ca97288131443c2/2020_05_25_Minutes.pdf"
+  },
+  {
+   "date": "2020-06-08",
+   "file": "2020-06-08_minutes_2020_06_08_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2020/e2f4f99805d3af2885970d018ca97288131443c2/2020_06_08_Minutes.pdf"
+  },
+  {
+   "date": "2020-06-29",
+   "file": "2020-06-29_minutes_2020_06_29_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2020/e2f4f99805d3af2885970d018ca97288131443c2/2020_06_29_Minutes.pdf"
+  },
+  {
+   "date": "2020-07-13",
+   "file": "2020-07-13_minutes_2020_07_13_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2020/e2f4f99805d3af2885970d018ca97288131443c2/2020_07_13_Minutes.pdf"
+  },
+  {
+   "date": "2020-07-27",
+   "file": "2020-07-27_minutes_2020_07_27_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2020/e2f4f99805d3af2885970d018ca97288131443c2/2020_07_27_Minutes.pdf"
+  },
+  {
+   "date": "2020-08-10",
+   "file": "2020-08-10_minutes_2020_08_10_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2020/e2f4f99805d3af2885970d018ca97288131443c2/2020_08_10_Minutes.pdf"
+  },
+  {
+   "date": "2020-09-14",
+   "file": "2020-09-14_minutes_2020_09_14_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2020/e2f4f99805d3af2885970d018ca97288131443c2/2020_09_14_Minutes.pdf"
+  },
+  {
+   "date": "2020-09-29",
+   "file": "2020-09-29_minutes_2020_09_29_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2020/e2f4f99805d3af2885970d018ca97288131443c2/2020_09_29_Minutes.pdf"
+  },
+  {
+   "date": "2020-10-13",
+   "file": "2020-10-13_minutes_2020_10_13_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2020/e2f4f99805d3af2885970d018ca97288131443c2/2020_10_13_Minutes.pdf"
+  },
+  {
+   "date": "2020-10-26",
+   "file": "2020-10-26_minutes_2020_10_26_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2020/e2f4f99805d3af2885970d018ca97288131443c2/2020_10_26_Minutes.pdf"
+  },
+  {
+   "date": "2020-11-09",
+   "file": "2020-11-09_minutes_2020_11_09_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2020/e2f4f99805d3af2885970d018ca97288131443c2/2020_11_09_Minutes.pdf"
+  },
+  {
+   "date": "2020-11-30",
+   "file": "2020-11-30_minutes_2020_11_30_Budget_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2020/e2f4f99805d3af2885970d018ca97288131443c2/2020_11_30_Budget_Minutes.pdf"
+  },
+  {
+   "date": "2020-11-30",
+   "file": "2020-11-30_minutes_2020_11_30_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2020/e2f4f99805d3af2885970d018ca97288131443c2/2020_11_30_Minutes.pdf"
+  },
+  {
+   "date": "2020-12-07",
+   "file": "2020-12-07_minutes_2020_12_07_Budget_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2020/e2f4f99805d3af2885970d018ca97288131443c2/2020_12_07_Budget_Minutes.pdf"
+  },
+  {
+   "date": "2020-12-14",
+   "file": "2020-12-14_minutes_2020_12_14_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2020/e2f4f99805d3af2885970d018ca97288131443c2/2020_12_14_Minutes.pdf"
+  },
+  {
+   "date": "2021-01-11",
+   "file": "2021-01-11_minutes_2021_01_11_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2021/3270295b74fa10d0a140c021cb1b1e6c3631a508/2021_01_11_Minutes.pdf"
+  },
+  {
+   "date": "2021-01-25",
+   "file": "2021-01-25_minutes_2021_01_25_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2021/3270295b74fa10d0a140c021cb1b1e6c3631a508/2021_01_25_Minutes.pdf"
+  },
+  {
+   "date": "2021-02-08",
+   "file": "2021-02-08_minutes_2021_02_08_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2021/3270295b74fa10d0a140c021cb1b1e6c3631a508/2021_02_08_Minutes.pdf"
+  },
+  {
+   "date": "2021-02-22",
+   "file": "2021-02-22_minutes_2021_02_22_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2021/3270295b74fa10d0a140c021cb1b1e6c3631a508/2021_02_22_Minutes.pdf"
+  },
+  {
+   "date": "2021-03-08",
+   "file": "2021-03-08_minutes_2021_03_08_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2021/3270295b74fa10d0a140c021cb1b1e6c3631a508/2021_03_08_Minutes.pdf"
+  },
+  {
+   "date": "2021-03-29",
+   "file": "2021-03-29_minutes_2021_03_29_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2021/3270295b74fa10d0a140c021cb1b1e6c3631a508/2021_03_29_Minutes.pdf"
+  },
+  {
+   "date": "2021-04-12",
+   "file": "2021-04-12_minutes_2021_04_12_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2021/3270295b74fa10d0a140c021cb1b1e6c3631a508/2021_04_12_Minutes.pdf"
+  },
+  {
+   "date": "2021-04-26",
+   "file": "2021-04-26_minutes_2021_04_26_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2021/3270295b74fa10d0a140c021cb1b1e6c3631a508/2021_04_26_Minutes.pdf"
+  },
+  {
+   "date": "2021-05-10",
+   "file": "2021-05-10_minutes_2021_05_10_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2021/3270295b74fa10d0a140c021cb1b1e6c3631a508/2021_05_10_Minutes.pdf"
+  },
+  {
+   "date": "2021-05-31",
+   "file": "2021-05-31_minutes_2021_05_31_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2021/3270295b74fa10d0a140c021cb1b1e6c3631a508/2021_05_31_Minutes.pdf"
+  },
+  {
+   "date": "2021-06-14",
+   "file": "2021-06-14_minutes_2021_06_14_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2021/3270295b74fa10d0a140c021cb1b1e6c3631a508/2021_06_14_Minutes.pdf"
+  },
+  {
+   "date": "2021-06-28",
+   "file": "2021-06-28_minutes_2021_06_28_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2021/3270295b74fa10d0a140c021cb1b1e6c3631a508/2021_06_28_Minutes.pdf"
+  },
+  {
+   "date": "2021-07-12",
+   "file": "2021-07-12_minutes_2021_07_12_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2021/3270295b74fa10d0a140c021cb1b1e6c3631a508/2021_07_12_Minutes.pdf"
+  },
+  {
+   "date": "2021-08-09",
+   "file": "2021-08-09_minutes_2021_08_09_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2021/3270295b74fa10d0a140c021cb1b1e6c3631a508/2021_08_09_Minutes.pdf"
+  },
+  {
+   "date": "2021-09-13",
+   "file": "2021-09-13_minutes_2021_09_13_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2021/3270295b74fa10d0a140c021cb1b1e6c3631a508/2021_09_13_Minutes.pdf"
+  },
+  {
+   "date": "2021-09-27",
+   "file": "2021-09-27_minutes_2021_09_27_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2021/3270295b74fa10d0a140c021cb1b1e6c3631a508/2021_09_27_Minutes.pdf"
+  },
+  {
+   "date": "2021-10-12",
+   "file": "2021-10-12_minutes_2021_10_12_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2021/3270295b74fa10d0a140c021cb1b1e6c3631a508/2021_10_12_Minutes.pdf"
+  },
+  {
+   "date": "2021-10-25",
+   "file": "2021-10-25_minutes_2021_10_25_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2021/3270295b74fa10d0a140c021cb1b1e6c3631a508/2021_10_25_Minutes.pdf"
+  },
+  {
+   "date": "2021-11-15",
+   "file": "2021-11-15_minutes_2021_11_15_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2021/3270295b74fa10d0a140c021cb1b1e6c3631a508/2021_11_15_Minutes.pdf"
+  },
+  {
+   "date": "2021-11-29",
+   "file": "2021-11-29_minutes_2021_11_29_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2021/3270295b74fa10d0a140c021cb1b1e6c3631a508/2021_11_29_Minutes.pdf"
+  },
+  {
+   "date": "2021-12-06",
+   "file": "2021-12-06_minutes_2021_12_06_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2021/3270295b74fa10d0a140c021cb1b1e6c3631a508/2021_12_06_Minutes.pdf"
+  },
+  {
+   "date": "2021-12-13",
+   "file": "2021-12-13_minutes_2021_12_13_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2021/3270295b74fa10d0a140c021cb1b1e6c3631a508/2021_12_13_Minutes.pdf"
+  },
+  {
+   "date": "2022-01-10",
+   "file": "2022-01-10_minutes_2022_01_10_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2022/3508e31ebed0211a0750ed6776220e5786df6e17/2022_01_10_Minutes.pdf"
+  },
+  {
+   "date": "2022-01-31",
+   "file": "2022-01-31_minutes_2022_01_31_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2022/3508e31ebed0211a0750ed6776220e5786df6e17/2022_01_31_Minutes.pdf"
+  },
+  {
+   "date": "2022-02-07",
+   "file": "2022-02-07_minutes_2022_02_07_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2022/3508e31ebed0211a0750ed6776220e5786df6e17/2022_02_07_Minutes.pdf"
+  },
+  {
+   "date": "2022-02-22",
+   "file": "2022-02-22_minutes_2022_02_22_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2022/3508e31ebed0211a0750ed6776220e5786df6e17/2022_02_22_Minutes.pdf"
+  },
+  {
+   "date": "2022-03-21",
+   "file": "2022-03-21_minutes_2022_03_21_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2022/3508e31ebed0211a0750ed6776220e5786df6e17/2022_03_21_Minutes.pdf"
+  },
+  {
+   "date": "2022-04-11",
+   "file": "2022-04-11_minutes_2022_04_11_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2022/3508e31ebed0211a0750ed6776220e5786df6e17/2022_04_11_Minutes.pdf"
+  },
+  {
+   "date": "2022-05-02",
+   "file": "2022-05-02_minutes_2022_05_02_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2022/3508e31ebed0211a0750ed6776220e5786df6e17/2022_05_02_Minutes.pdf"
+  },
+  {
+   "date": "2022-05-24",
+   "file": "2022-05-24_minutes_2022_05_24_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2022/3508e31ebed0211a0750ed6776220e5786df6e17/2022_05_24_Minutes.pdf"
+  },
+  {
+   "date": "2022-06-13",
+   "file": "2022-06-13_minutes_2022_06_13_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2022/3508e31ebed0211a0750ed6776220e5786df6e17/2022_06_13_Minutes.pdf"
+  },
+  {
+   "date": "2022-07-11",
+   "file": "2022-07-11_minutes_2022_07_11_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2022/3508e31ebed0211a0750ed6776220e5786df6e17/2022_07_11_Minutes.pdf"
+  },
+  {
+   "date": "2022-08-08",
+   "file": "2022-08-08_minutes_2022_08_08_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2022/3508e31ebed0211a0750ed6776220e5786df6e17/2022_08_08_Minutes.pdf"
+  },
+  {
+   "date": "2022-08-18",
+   "file": "2022-08-18_minutes_2022_08_18_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2022/3508e31ebed0211a0750ed6776220e5786df6e17/2022_08_18_Minutes.pdf"
+  },
+  {
+   "date": "2022-08-29",
+   "file": "2022-08-29_minutes_2022_08_29_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2022/3508e31ebed0211a0750ed6776220e5786df6e17/2022_08_29_Minutes.pdf"
+  },
+  {
+   "date": "2022-09-15",
+   "file": "2022-09-15_minutes_2022_09_15_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2022/3508e31ebed0211a0750ed6776220e5786df6e17/2022_09_15_Minutes.pdf"
+  },
+  {
+   "date": "2022-09-20",
+   "file": "2022-09-20_minutes_2022_09_20_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2022/3508e31ebed0211a0750ed6776220e5786df6e17/2022_09_20_Minutes.pdf"
+  },
+  {
+   "date": "2022-11-07",
+   "file": "2022-11-07_minutes_2022_11_07_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2022/3508e31ebed0211a0750ed6776220e5786df6e17/2022_11_07_Minutes.pdf"
+  },
+  {
+   "date": "2025-04-07",
+   "file": "2025-04-07_minutes_2025-04-07_Council_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2025/e5f6017f30a2321b55c9e3a58154450e8f24374a/2025-04-07%20Council%20Minutes.pdf"
+  },
+  {
+   "date": "2025-09-02",
+   "file": "2025-09-02_minutes_2025-09-02_Council_Minutes.pdf",
+   "url": "https://raw.githubusercontent.com/cityssm/council-agendas-2025/e5f6017f30a2321b55c9e3a58154450e8f24374a/2025-09-02%20Council%20Minutes.pdf"
+  }
+ ]
+}

@@ -7,9 +7,11 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 PARSED_DIR = PROJECT_ROOT / "parsed"
 GOLD_DIR = Path(__file__).resolve().parent / "gold"
 
-# The gold meetings: chosen to span 2022-2026 and every layout variant the
+# The gold meetings: chosen to span 2018-2026 and every layout variant the
 # parser has to handle. Each was checked item by item against the PDF text.
 GOLD_DOCS = [
+    "2019-08-12_minutes_2019_08_12_Minutes",                     # "Majority" vote tables, "(Conflict)" after names, hand correction
+    "2021-11-15_minutes_2021_11_15_Minutes",                     # No Conflict column, split votes, by-law printed twice, by-law typo
     "2022-11-21_minutes_2022_11_21_Minutes",                     # oldest format (F1/F2 fonts), postponement, recorded votes
     "2023-01-30_minutes_2023_01_30_Minutes",                     # Amendment + "Motion as Amended", substituted motion
     "2023-08-28_minutes_Post-Meeting-Minutes-Regular-Council-Meeting_Aug28_2023-English_1",  # item number reused in source

@@ -29,6 +29,9 @@ def test_clean_name():
 
 def test_running_headers():
     for text in ("Minutes of November 16, 2026 Inaugural Meeting of Council",
+                 "Minutes of December 6 and 7, 2021 Budget Meeting",
+                 "July 27 2020 Special Council Minutes",
+                 "December 14, 2020 Council Meeting",
                  "September 22, 2025 Council Minutes"):
         assert RUNNING_HEADER_RE.match(text), text
     # Body text about earlier minutes is not a page header.
